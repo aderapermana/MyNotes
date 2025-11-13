@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etJudul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/judul_catatan" />
+
+    <EditText
+        android:id="@+id/etIsi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/isi_catatan"
+        android:minLines="3" android:gravity="top" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/prioritas"
+        android:layout_marginTop="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgPrioritas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"> <RadioButton
+        android:id="@+id/rbPenting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/penting"/>
+        <RadioButton
+            android:id="@+id/rbNormal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/normal"
+            android:checked="true"/>
+        <RadioButton
+            android:id="@+id/rbRendah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rendah"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSimpan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/simpan" android:layout_marginTop="24dp"/>
+
+</LinearLayout>
